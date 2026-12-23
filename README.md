@@ -1,5 +1,7 @@
 # KINGDOM Evaluation Covenant v0.1
 
+> **Finished as a design.** These three drafts were never run. The website edition has been retired, so the thekingdom.dev addresses below no longer open. The files here are the record. Archived in December 2026.
+
 **Evaluation Covenant · Phase 0 · Draft · Unsealed · Unregistered · No Run**
 
 **State: Draft · Unsealed · Unregistered · No Run · No Result · Not Approved**
